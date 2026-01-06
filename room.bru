@@ -1,0 +1,44 @@
+meta {
+  name: room
+  type: http
+  seq: 2
+}
+
+get {
+  url: https://localhost/go-api//api/v5/hotel/roomsAvailable?hotelId=776&checkin=2026-03-28&checkout=2026-03-29&totalRoom=1&totalAdult=2&totalChild=0&countryOfPassport=TH&lang=th-th
+  body: none
+  auth: inherit
+}
+
+params:query {
+  hotelId: 776
+  checkin: 2026-03-28
+  checkout: 2026-03-29
+  totalRoom: 1
+  totalAdult: 2
+  totalChild: 0
+  countryOfPassport: TH
+  lang: th-th
+}
+
+headers {
+  side: web-client
+  sec-ch-ua-platform: "Windows"
+  authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnb2FwaS50cmF2ZWxpZ28uY29tIiwiaWQiOiI0NyIsImlhdCI6MTc2NzY3MzQ2OSwiZXhwIjoxNzY3NjgwNjY5fQ.IB_AJLU-v8JvuvxV2lX3FQwAJIc2bA042Syqq3KXXMo
+  preferred-currency: THB
+  ga-session-id: 1763026173
+  Referer: https://www.gother.online/
+  accept-language: th
+  sec-ch-ua: "Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"
+  user-ip-address: 171.102.194.107
+  sec-ch-ua-mobile: ?0
+  ga-client-id: GA1.1.457685677.1758859628
+  device: web-view
+  User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+  Cookie: ci_session=vfh5gkc8akf8a9ubkfjr0n239san43d0
+}
+
+settings {
+  encodeUrl: false
+  timeout: 0
+}
