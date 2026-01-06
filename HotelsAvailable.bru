@@ -1,0 +1,41 @@
+meta {
+  name: HotelsAvailable
+  type: http
+  seq: 3
+}
+
+get {
+  url: https://localhost/go-api//api/v3/hotel/HotelsAvailable?destinationId=1428&totalRoom=1&totalAdult=2&countryOfPassport=TH&page=1&isLogin=false&preferredCurrency=THB&checkin=2025-11-19&checkout=2025-11-20&totalChild=0&limit=9999
+  body: none
+  auth: inherit
+}
+
+params:query {
+  destinationId: 1428
+  totalRoom: 1
+  totalAdult: 2
+  countryOfPassport: TH
+  page: 1
+  isLogin: false
+  preferredCurrency: THB
+  checkin: 2025-11-19
+  checkout: 2025-11-20
+  totalChild: 0
+  limit: 9999
+}
+
+headers {
+  Accept-Language: th
+  account-id: 2
+  utm-id: 45
+  utm-ref;: 
+  account-id;: 
+  device;: 
+  sse-enable: 0
+  preferred-currency: THB
+  Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnb2FwaS50cmF2ZWxpZ28uY29tIiwiaWQiOiI0NyIsImlhdCI6MTc2NzY3MzQ2OSwiZXhwIjoxNzY3NjgwNjY5fQ.IB_AJLU-v8JvuvxV2lX3FQwAJIc2bA042Syqq3KXXMo
+}
+
+settings {
+  encodeUrl: false
+}
